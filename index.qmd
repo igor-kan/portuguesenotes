@@ -1,0 +1,35 @@
+---
+title: "Portuguese Notes"
+subtitle: "Study notes for Portuguese"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Portuguese Notes
+### Study notes for Portuguese
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Portuguese Notes](https://portuguesenotes.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Study notes and learning material for Portuguese: pronunciation, core vocabulary, grammar patterns, and reading practice.
+
+## What you will find
+
+- Pronunciation
+- Core vocabulary
+- Grammar patterns
+- Reading practice
+- Cultural notes
